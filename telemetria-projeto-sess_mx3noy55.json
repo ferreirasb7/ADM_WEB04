@@ -1,0 +1,917 @@
+{
+  "schema": "BuscaWeb-Site-Telemetry",
+  "exportedAt": "2026-11-30T19:25:54.570Z",
+  "seoMeta": {
+    "title": "Yellow Jacket | Moda Masculina Jovem e Urbana",
+    "metaDescription": "Encontre camisetas oversized, moletons, calças cargo e acessórios na Yellow Jacket. Monte combinações no provador 3D e descubra seu estilo.",
+    "canonical": "https://seu-dominio.com.br/",
+    "htmlLang": "pt-BR",
+    "hasViewport": true,
+    "h1Count": 1,
+    "h2Count": 3,
+    "h3Count": 5,
+    "totalImages": 1,
+    "imagesWithoutAlt": 0,
+    "hasSchemaJsonLd": true,
+    "ctaCount": 12,
+    "wordCount": 354
+  },
+  "eventos": [
+    {
+      "sessao": "sess_mx3ngn2i",
+      "tipo": "page_view",
+      "timestamp": 1796066233291,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "Yellow Jacket | Moda Masculina Jovem e Urbana"
+      }
+    },
+    {
+      "sessao": "sess_mx3ngn2i",
+      "tipo": "time_on_section",
+      "timestamp": 1796066233352,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mx3ngn2i",
+      "tipo": "exit",
+      "timestamp": 1796066237739,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "page_view",
+      "timestamp": 1796066620890,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "Yellow Jacket | Moda Masculina Jovem e Urbana"
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "time_on_section",
+      "timestamp": 1796066620949,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066622362,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 991,
+        "y": 311,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066624634,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 786,
+        "y": 281,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066625330,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 1376,
+        "y": 756,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "time_on_section",
+      "timestamp": 1796066626512,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 317,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 6
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "time_on_section",
+      "timestamp": 1796066626898,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 888,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "scroll",
+      "timestamp": 1796066627280,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1375,
+      "dados": {
+        "profundidade": 100
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066628266,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 543,
+        "y": 194,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "form_start",
+      "timestamp": 1796066629674,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {}
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066631194,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 484,
+        "y": 184,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066631546,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 525,
+        "y": 245,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066644186,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 577,
+        "y": 348,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066646915,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 467,
+        "y": 319,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066647362,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 667,
+        "y": 424,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066648763,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 467,
+        "y": 401,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066649466,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 669,
+        "y": 520,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066657498,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 849,
+        "y": 497,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "cta_click",
+      "timestamp": 1796066676498,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Enviar agora →",
+        "x": 936,
+        "y": 586
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066676498,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 936,
+        "y": 586,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "form_submit",
+      "timestamp": 1796066676499,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "nome_mascarado": "vitor ***",
+        "email_mascarado": "vi***@gmail.com",
+        "telefone_mascarado": "—",
+        "servico": "Dúvidas sobre pedidos",
+        "persona_hint": "pedido",
+        "tem_mensagem": true,
+        "tamanho_mensagem": 49
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066677450,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 669,
+        "y": 197,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066679186,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 602,
+        "y": 274,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066686746,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 570,
+        "y": 313,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066686747,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 570,
+        "y": 313,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066687036,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 578,
+        "y": 348,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066687402,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 575,
+        "y": 343,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066688058,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 467,
+        "y": 319,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066688514,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 582,
+        "y": 421,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066692410,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 467,
+        "y": 401,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066692738,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 555,
+        "y": 488,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "cta_click",
+      "timestamp": 1796066704898,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Enviar agora →",
+        "x": 601,
+        "y": 587
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066704899,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 601,
+        "y": 587,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "form_submit",
+      "timestamp": 1796066704900,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "nome_mascarado": "juan ***",
+        "email_mascarado": "ju***@gmail.com",
+        "telefone_mascarado": "—",
+        "servico": "Sorteios e promoções",
+        "persona_hint": "outro",
+        "tem_mensagem": true,
+        "tamanho_mensagem": 51
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066705834,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 727,
+        "y": 164,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066708954,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 756,
+        "y": 313,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066708955,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 756,
+        "y": 313,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066709210,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 756,
+        "y": 304,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066709211,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 756,
+        "y": 304,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066709730,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 758,
+        "y": 272,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066720186,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 762,
+        "y": 321,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066720682,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 754,
+        "y": 347,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066721146,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 697,
+        "y": 328,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066722515,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 467,
+        "y": 319,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066722978,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 655,
+        "y": 419,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066723946,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 643,
+        "y": 358,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066726347,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 467,
+        "y": 319,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066726722,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 639,
+        "y": 427,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066727307,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 467,
+        "y": 401,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066727586,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 645,
+        "y": 507,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "cta_click",
+      "timestamp": 1796066752802,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Enviar agora →",
+        "x": 747,
+        "y": 606
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "click",
+      "timestamp": 1796066752803,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "x": 747,
+        "y": 606,
+        "scrollY": 1377
+      }
+    },
+    {
+      "sessao": "sess_mx3noy55",
+      "tipo": "form_submit",
+      "timestamp": 1796066752803,
+      "url": "https://ferreirasb7.github.io/yellow-jacket/",
+      "viewport": {
+        "w": 1440,
+        "h": 773
+      },
+      "scrollY": 1377,
+      "dados": {
+        "nome_mascarado": "cristiano ***",
+        "email_mascarado": "cr***@outlook.com",
+        "telefone_mascarado": "—",
+        "servico": "Trocas, entregas ou suporte",
+        "persona_hint": "provador",
+        "tem_mensagem": true,
+        "tamanho_mensagem": 64
+      }
+    }
+  ]
+}
